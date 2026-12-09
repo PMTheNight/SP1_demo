@@ -18,11 +18,13 @@ Open http://127.0.0.1:8000. Use a local server rather than double-clicking HTML 
 
 - `index.html`: login preview and entry links.
 - `pages/`: rider home, profile, settings, sample history, scan, rental, wallet and help.
-- `pages/admin/dashboard.html`: operations dashboard.
+- `pages/admin/overview.html`, `bike-fleet.html`, `stations.html`, `rentals.html`, `transfers.html`: separate admin pages. `dashboard.html` forwards old entry links to Overview.
 - `css/tokens.css`: rider colors and theme variables.
 - `css/base.css`: reset and element defaults.
 - `css/components.css`: shared rider layout, navigation, cards and buttons.
-- `css/pages/`: page-specific styles; dashboard styles are isolated from rider styles.
+- `css/pages/`: rider page-specific styles.
+- `css/admin/shared.css`: reusable admin layout, colors and components.
+- `css/admin/overview.css`, `bike-fleet.css`, `stations.css`, `rentals.css`, `transfers.css`: styles owned by each admin page.
 - `js/shared/`: theme, translations, localization, navigation and shared initialization.
 - `js/services/storage.js`: preference storage with an in-memory fallback when browser storage is unavailable.
 - `js/pages/`: page entry modules. `common.js` initializes pages with no separate behavior.
@@ -69,8 +71,12 @@ Then open affected pages, verify their main interactions, check phone and deskto
 
 ## Migration notes
 
-Original files remain in Senior PJ1. This clean project excludes old-js, old_css, archived ZIPs and unrelated spreadsheets. The old `pages/index.html` dashboard is now `pages/admin/dashboard.html`; root `index.html` remains the login entry. Broken links to wallet and rider home now have destinations. The missing rental stylesheet was supplied. The combined script was split into modules and its syntax error removed. Malformed history CSS selectors were corrected. Rider navigation and settings use local text symbols instead of a CDN icon runtime; dashboard SVG icons remain intact. The dashboard still uses Google Fonts with local fallbacks.
+Original files remain in Senior PJ1. This clean project excludes old-js, old_css, archived ZIPs and unrelated spreadsheets. The old `pages/index.html` dashboard is now split under `pages/admin/`; root `index.html` remains the login entry. Broken links to wallet and rider home now have destinations. The missing rental stylesheet was supplied. The combined script was split into modules and its syntax error removed. Malformed history CSS selectors were corrected. Rider navigation and settings use local text symbols instead of a CDN icon runtime; dashboard SVG icons remain intact. The dashboard still uses Google Fonts with local fallbacks.
 
 ## Verification performed
 
 All 10 HTML pages passed local link/anchor, duplicate-ID and module checks, and all JavaScript files passed Node syntax validation. Browser checks confirmed nickname persistence, dark-theme persistence, manual bike entry to rental preview, and admin section routing. No browser console errors were observed during those flows. Complete cross-browser, mobile and backend integration testing remains necessary before release.
+
+## Separate admin pages
+
+Admin sidebar links open independent HTML documents; no hash router or dashboard.js is required. Each document contains only its own screen and loads shared.css followed by its matching page stylesheet. Edit shared admin components in shared.css, and feature-specific styles in the matching page file. Fleet table styling has its own file even though most fleet components are reused elsewhere. Shared header/sidebar markup is repeated in the five static documents; keep links consistent when changing it. No backend operations were added.
