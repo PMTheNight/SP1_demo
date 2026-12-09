@@ -1,6 +1,11 @@
-node_modules/
-.DS_Store
-__pycache__/
+.venv/
+.venv-1/
 .env
+data/
+__pycache__/
+*.pyc
+
+.DS_Store
 .env.*
 !.env.example
+.github/modernize/.runtime/

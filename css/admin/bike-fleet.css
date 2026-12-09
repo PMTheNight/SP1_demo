@@ -1,8 +1,0 @@
-/* Admin bike-fleet: page-specific styles. */
-.status--available { color: var(--green); }
-.status--available i { background: var(--green); }
-.status--maintenance { color: var(--warning); }
-.status--maintenance i { background: var(--warning); }
-.status--offline { color: var(--danger); }
-.status--offline i { background: var(--danger); }
-#bike-fleet .data-table { min-width: 720px; }

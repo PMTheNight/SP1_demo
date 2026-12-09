@@ -166,6 +166,25 @@
    10. SHARED BOTTOM NAVIGATION
    Same centered location on Profile and Settings.
 ===================================== */
+/* Lucide Bottom Navigation Icons */
+
+.bottom-nav .nav-icon-wrap {
+    width: 50px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+}
+
+.bottom-nav .nav-icon-wrap svg {
+    width: 30px;
+    height: 30px;
+    stroke-width: 2;
+}
+
+.bottom-nav a.active .nav-icon-wrap {
+    background-color: var(--selected);
+}
 .bottom-nav {
     position: fixed;
     bottom: 0;

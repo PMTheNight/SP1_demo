@@ -1,223 +1,225 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ride History | AU SmartBike</title>
 
-    
-    
 
-    
-    
 
-    
-    
-<link rel="stylesheet" href="../css/tokens.css">
-<link rel="stylesheet" href="../css/base.css">
-<link rel="stylesheet" href="../css/components.css">
-<link rel="stylesheet" href="../css/pages/history.css">
-<script type="module" src="../js/pages/common.js"></script>
+
+
+
+    <!-- Lucide Icons Library -->
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+
+
+    <link rel="stylesheet" href="../css/tokens.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/pages/history.css">
+    <script type="module" src="../js/pages/common.js"></script>
+
+
 </head>
 
 <body class="history-page" data-page="history">
-<div class="app-shell">
+    <div class="app-shell">
 
-    
-    <header class="app-header">
-        <div class="brand">
-            <span class="brand-logo">AU</span>
-            <span>SmartBike</span>
-        </div>
-    </header>
 
-    
-    <main class="page-content">
+        <header class="app-header">
+            <div class="brand">
+                <span class="brand-logo">AU</span>
+                <span>SmartBike</span>
+            </div>
+        </header>
 
-        
-        <div class="page-heading">
-            <a href="profile.html" class="back-link">
-                ← <span data-i18n="back">Back</span>
-            </a>
 
-            <h1 data-i18n="rideHistory">Ride History</h1>
+        <main class="page-content">
 
-            <p class="page-description"
-               data-i18n="historySubtitle">
-                Your campus journeys, all in one place.
-            </p>
-        </div>
 
-        
-        <p class="notice">Sample ride history — these records are demonstration data.</p><section class="ride-summary" aria-label="Ride Summary">
+            <div class="page-heading">
+                <a href="profile.html" class="back-link">
+                    ← <span data-i18n="back">Back</span>
+                </a>
 
-            
-            <div class="summary-item">
-                <p data-i18n="totalRides">Total rides</p>
-                <h2 id="totalRides">8</h2>
+                <h1 data-i18n="rideHistory">Ride History</h1>
+
+                <p class="page-description" data-i18n="historySubtitle">
+                    Your campus journeys, all in one place.
+                </p>
             </div>
 
-            
-            <div class="summary-item">
-                <p data-i18n="spending">Spending</p>
-                <h2 id="totalSpending">฿80</h2>
-            </div>
 
-        </section>
+            <p class="notice">Sample ride history — these records are demonstration data.</p>
+            <section class="ride-summary" aria-label="Ride Summary">
 
-        
-        <section class="recent-rides">
 
-            <div class="section-heading">
-                <h2 data-i18n="recentRides">Recent rides</h2>
-                <span data-i18n="november">November</span>
-            </div>
+                <div class="summary-item">
+                    <p data-i18n="totalRides">Total rides</p>
+                    <h2 id="totalRides">8</h2>
+                </div>
 
-            
-            <div class="ride-list">
 
-                
-                <article class="ride-card">
+                <div class="summary-item">
+                    <p data-i18n="spending">Spending</p>
+                    <h2 id="totalSpending">฿80</h2>
+                </div>
 
-                    
-                    <div class="ride-card-header">
-                        <span class="ride-date">
-                            13 Nov · 09:10
-                        </span>
+            </section>
 
-                        <span class="ride-status"
-                              data-i18n="completed">
-                            Completed
-                        </span>
-                    </div>
 
-                    
-                    <div class="ride-route">
+            <section class="recent-rides">
 
-                        <div class="route-stop start">
-                            <span class="route-dot"></span>
-                            <strong>AU CL Building</strong>
+                <div class="section-heading">
+                    <h2 data-i18n="recentRides">Recent rides</h2>
+                    <span data-i18n="november">November</span>
+                </div>
+
+
+                <div class="ride-list">
+
+
+                    <article class="ride-card">
+
+
+                        <div class="ride-card-header">
+                            <span class="ride-date">
+                                13 Nov · 09:10
+                            </span>
+
+                            <span class="ride-status" data-i18n="completed">
+                                Completed
+                            </span>
                         </div>
 
-                        <div class="route-stop end">
-                            <span class="route-dot"></span>
-                            <strong>AU Mall</strong>
+
+                        <div class="ride-route">
+
+                            <div class="route-stop start">
+                                <span class="route-dot"></span>
+                                <strong>AU CL Building</strong>
+                            </div>
+
+                            <div class="route-stop end">
+                                <span class="route-dot"></span>
+                                <strong>AU Mall</strong>
+                            </div>
+
                         </div>
 
-                    </div>
 
-                    
-                    <div class="ride-card-footer">
-                        <span class="ride-details">
-                            12 min · 1.8 km
-                        </span>
+                        <div class="ride-card-footer">
+                            <span class="ride-details">
+                                12 min · 1.8 km
+                            </span>
 
-                        <strong class="ride-fare">฿10</strong>
-                    </div>
-
-                </article>
-
-                
-                <article class="ride-card">
-
-                    
-                    <div class="ride-card-header">
-                        <span class="ride-date">
-                            12 Nov · 17:45
-                        </span>
-
-                        <span class="ride-status"
-                              data-i18n="completed">
-                            Completed
-                        </span>
-                    </div>
-
-                    
-                    <div class="ride-route">
-
-                        <div class="route-stop start">
-                            <span class="route-dot"></span>
-                            <strong>Sports Center</strong>
+                            <strong class="ride-fare">฿10</strong>
                         </div>
 
-                        <div class="route-stop end">
-                            <span class="route-dot"></span>
-                            <strong>Dormitory</strong>
+                    </article>
+
+
+                    <article class="ride-card">
+
+
+                        <div class="ride-card-header">
+                            <span class="ride-date">
+                                12 Nov · 17:45
+                            </span>
+
+                            <span class="ride-status" data-i18n="completed">
+                                Completed
+                            </span>
                         </div>
 
-                    </div>
 
-                    
-                    <div class="ride-card-footer">
-                        <span class="ride-details">
-                            18 min · 2.6 km
-                        </span>
+                        <div class="ride-route">
 
-                        <strong class="ride-fare">฿10</strong>
-                    </div>
+                            <div class="route-stop start">
+                                <span class="route-dot"></span>
+                                <strong>Sports Center</strong>
+                            </div>
 
-                </article>
+                            <div class="route-stop end">
+                                <span class="route-dot"></span>
+                                <strong>Dormitory</strong>
+                            </div>
 
-                
-                <article class="ride-card">
-
-                    
-                    <div class="ride-card-header">
-                        <span class="ride-date">
-                            11 Nov · 08:35
-                        </span>
-
-                        <span class="ride-status"
-                              data-i18n="completed">
-                            Completed
-                        </span>
-                    </div>
-
-                    
-                    <div class="ride-route">
-
-                        <div class="route-stop start">
-                            <span class="route-dot"></span>
-                            <strong>Dormitory</strong>
                         </div>
 
-                        <div class="route-stop end">
-                            <span class="route-dot"></span>
-                            <strong>AU CL Building</strong>
+
+                        <div class="ride-card-footer">
+                            <span class="ride-details">
+                                18 min · 2.6 km
+                            </span>
+
+                            <strong class="ride-fare">฿10</strong>
                         </div>
 
-                    </div>
+                    </article>
 
-                    
-                    <div class="ride-card-footer">
-                        <span class="ride-details">
-                            15 min · 2.1 km
-                        </span>
 
-                        <strong class="ride-fare">฿10</strong>
-                    </div>
+                    <article class="ride-card">
 
-                </article>
 
-            </div>
-        </section>
+                        <div class="ride-card-header">
+                            <span class="ride-date">
+                                11 Nov · 08:35
+                            </span>
 
-        
-        <section class="history-info">
-            <p data-i18n="showingRecent">
-                Showing your 3 most recent rides.
-            </p>
+                            <span class="ride-status" data-i18n="completed">
+                                Completed
+                            </span>
+                        </div>
 
-            <p data-i18n="recordsNote">
-                Trip records include duration, distance and fare.
-            </p>
-        </section>
 
-    </main>
+                        <div class="ride-route">
 
-    
-    <nav class="bottom-nav" aria-label="Main navigation" data-navigation></nav>
+                            <div class="route-stop start">
+                                <span class="route-dot"></span>
+                                <strong>Dormitory</strong>
+                            </div>
 
-</div>
+                            <div class="route-stop end">
+                                <span class="route-dot"></span>
+                                <strong>AU CL Building</strong>
+                            </div>
+
+                        </div>
+
+
+                        <div class="ride-card-footer">
+                            <span class="ride-details">
+                                15 min · 2.1 km
+                            </span>
+
+                            <strong class="ride-fare">฿10</strong>
+                        </div>
+
+                    </article>
+
+                </div>
+            </section>
+
+
+            <section class="history-info">
+                <p data-i18n="showingRecent">
+                    Showing your 3 most recent rides.
+                </p>
+
+                <p data-i18n="recordsNote">
+                    Trip records include duration, distance and fare.
+                </p>
+            </section>
+
+        </main>
+
+
+        <nav class="bottom-nav" aria-label="Main navigation" data-navigation></nav>
+
+    </div>
 </body>
+
 </html>

@@ -1,6 +1,0 @@
-/* Admin rentals: page-specific styles. */
-.metric-card__value--currency { font-size: clamp(28px, 2.7vw, 36px); }
-.data-table--rentals { min-width: 900px; }
-.row-subtext { display: block; margin-top: 4px; color: var(--muted); font-size: 12px; font-weight: 400; }
-.status--overdue { color: var(--danger); }
-.status--overdue i { background: var(--danger); }

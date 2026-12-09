@@ -1,35 +1,595 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Help & safety | AU SmartBike</title>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Rules & Regulations | AU SmartBike</title>
+
+    <!-- Lucide Icons Library -->
+    <script
+        src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"
+        defer>
+    </script>
+
+    <!-- Shared CSS -->
     <link rel="stylesheet" href="../css/tokens.css">
     <link rel="stylesheet" href="../css/base.css">
     <link rel="stylesheet" href="../css/components.css">
-    <script type="module" src="../js/pages/common.js"></script>
+
+    <!-- Help Page CSS -->
+    <link rel="stylesheet" href="../css/pages/help.css">
+
+    <!-- Help Page JavaScript -->
+    <script type="module" src="../js/pages/help.js"></script>
+
 </head>
 
 <body class="help-page" data-page="help">
+
     <div class="app-shell">
-        <header class="app-header"><a class="brand" href="home.html"><span class="brand-logo">AU</span>SmartBike</a>
+
+        <!-- =====================================
+             HEADER
+        ===================================== -->
+
+        <header class="app-header">
+
+            <a href="profile.html" class="brand">
+                <span class="brand-logo">AU</span>
+                <span>SmartBike</span>
+            </a>
+
         </header>
+
+
+        <!-- =====================================
+             MAIN CONTENT
+        ===================================== -->
+
         <main class="page-content">
+
+
+            <!-- =====================================
+                 PAGE HEADING
+            ===================================== -->
+
             <div class="page-heading">
-                <h1>Help & safety</h1>
+
+                <a href="profile.html" class="back-link">
+                    ← <span data-i18n="back">Back</span>
+                </a>
+
+                <h1 data-i18n="rulesRegulations">
+                    Rules &amp; Regulations
+                </h1>
+
+                <p class="page-description"
+                   data-i18n="helpSubtitle">
+                    Ride safely. We're here to help.
+                </p>
+
             </div>
-            <p>Check the brakes, tyres and seat before each ride. Follow campus cycling rules and park in designated
-                areas.</p>
-            <section class="notice">
-                <h2>Account support</h2>
-                <p>Sign-in, account creation and password recovery need the authentication backend. Your team must add
-                    the campus support contact before release.</p>
+
+
+            <!-- =====================================
+                 CONTACT ADMIN TEAM
+            ===================================== -->
+
+            <section class="assistance-card"
+                     aria-labelledby="assistance-title">
+
+                <h2 id="assistance-title">
+
+                    <i data-lucide="headset"
+                       aria-hidden="true"></i>
+
+                    <span data-i18n="helpAssistance">
+                        Need assistance?
+                    </span>
+
+                </h2>
+
+                <p data-i18n="helpContactIntro">
+                    Contact the SmartBike admin team for
+                    bicycle problems, rental issues,
+                    or safety concerns.
+                </p>
+
+                <button
+                    type="button"
+                    id="contact-admin"
+                    aria-expanded="false"
+                    aria-controls="contact-guidance"
+                    data-i18n="helpContact">
+
+                    Contact Admin Team
+
+                </button>
+
+                <p class="contact-hint"
+                   data-i18n="helpContactHint">
+                    Support contact details are not
+                    available yet. Open this button
+                    for guidance.
+                </p>
+
+                <p id="contact-guidance"
+                   data-i18n="helpContactUnavailable"
+                   hidden>
+
+                    No support phone, email or report
+                    form is connected yet.
+
+                    For urgent danger, contact local
+                    emergency services or campus
+                    security directly.
+
+                    For other issues, keep your bicycle
+                    ID and rental details until an
+                    official support channel is available.
+
+                </p>
+
             </section>
-            <p><a href="../index.html">Back to login</a></p>
+
+
+            <!-- =====================================
+                 RULES AND SAFETY TOPICS
+            ===================================== -->
+
+            <div class="help-topics">
+
+
+                <!-- =====================================
+                     1. ACCIDENTS & EMERGENCIES
+                ===================================== -->
+
+                <details class="help-topic">
+
+                    <summary>
+
+                        <i data-lucide="siren"
+                           aria-hidden="true"></i>
+
+                        <span class="topic-label">
+
+                            <span class="topic-title"
+                                  data-i18n="helpEmergency">
+                                Accidents &amp; Emergencies
+                            </span>
+
+                            <small data-i18n="helpEmergencySub">
+                                What to do when an accident happens
+                            </small>
+
+                        </span>
+
+                        <i data-lucide="chevron-right"
+                           class="topic-chevron"
+                           aria-hidden="true"></i>
+
+                    </summary>
+
+                    <div class="topic-content">
+
+                        <ol>
+
+                            <li data-i18n="rulesEmergency">
+                                Stop riding if an accident or
+                                unsafe fault occurs. Move to a
+                                safe place if possible. For
+                                immediate danger or injury,
+                                contact local emergency
+                                services or campus security.
+                            </li>
+
+                            <li data-i18n="rulesEvidence">
+                                When safe, note the bicycle ID,
+                                rental details, time, location
+                                and what happened. Take photos
+                                only when it is safe to do so.
+                            </li>
+
+                            <li data-i18n="rulesReport">
+                                Report problems during or after
+                                a rental through the official
+                                campus support channel when
+                                available. Do not continue
+                                riding a damaged bicycle.
+                            </li>
+
+                        </ol>
+
+                    </div>
+
+                </details>
+
+
+                <!-- =====================================
+                     2. REPORT AN INCIDENT
+                ===================================== -->
+
+                <details class="help-topic">
+
+                    <summary>
+
+                        <i data-lucide="file-warning"
+                           aria-hidden="true"></i>
+
+                        <span class="topic-label">
+
+                            <span class="topic-title"
+                                  data-i18n="helpIncident">
+                                Report an Incident
+                            </span>
+
+                            <small data-i18n="helpIncidentSub">
+                                During or after your rental
+                            </small>
+
+                        </span>
+
+                        <i data-lucide="chevron-right"
+                           class="topic-chevron"
+                           aria-hidden="true"></i>
+
+                    </summary>
+
+                    <div class="topic-content">
+
+                        <p class="notice"
+                           data-i18n="rulesReportNotice">
+
+                            Online incident submission is
+                            not available yet. This page
+                            does not send reports. Official
+                            support contact details still
+                            need to be added.
+
+                        </p>
+
+                        <ol>
+
+                            <li data-i18n="rulesEvidence">
+                                When safe, note the bicycle ID,
+                                rental details, time, location
+                                and what happened. Take photos
+                                only when it is safe to do so.
+                            </li>
+
+                            <li data-i18n="rulesReport">
+                                Report problems during or after
+                                a rental through the official
+                                campus support channel when
+                                available. Do not continue
+                                riding a damaged bicycle.
+                            </li>
+
+                            <li data-i18n="rulesReturnIssue">
+                                If the lock or return
+                                confirmation fails, record
+                                the bicycle ID, location
+                                and time, then seek support.
+                                Do not assume the rental
+                                has ended.
+                            </li>
+
+                        </ol>
+
+                    </div>
+
+                </details>
+
+
+                <!-- =====================================
+                     3. RIDING RULES & REGULATIONS
+                ===================================== -->
+
+                <details class="help-topic">
+
+                    <summary>
+
+                        <i data-lucide="book-open"
+                           aria-hidden="true"></i>
+
+                        <span class="topic-label">
+
+                            <span class="topic-title"
+                                  data-i18n="helpRiding">
+                                Riding Rules &amp; Regulations
+                            </span>
+
+                            <small data-i18n="helpRidingSub">
+                                Safe riding and bicycle returns
+                            </small>
+
+                        </span>
+
+                        <i data-lucide="chevron-right"
+                           class="topic-chevron"
+                           aria-hidden="true"></i>
+
+                    </summary>
+
+                    <div class="topic-content">
+
+                        <!-- Safety guidelines -->
+
+                        <h2 data-i18n="rulesSafety">
+                            Safety guidelines
+                        </h2>
+
+                        <ol>
+
+                            <li data-i18n="rulesCheck">
+                                Check brakes, tyres, lights
+                                and the seat before riding.
+                                Do not ride a damaged bicycle.
+                            </li>
+
+                            <li data-i18n="rulesRide">
+                                Wear a helmet, follow campus
+                                signs and give way to
+                                pedestrians. Slow down near
+                                people and in wet conditions.
+                            </li>
+
+                            <li data-i18n="rulesFocus">
+                                Keep both hands available for
+                                steering. Do not use your
+                                phone, carry passengers or
+                                ride while impaired.
+                            </li>
+
+                        </ol>
+
+
+                        <!-- Bicycle returns -->
+
+                        <h2 data-i18n="rulesReturns">
+                            Bicycle returns
+                        </h2>
+
+                        <ol>
+
+                            <li data-i18n="rulesPark">
+                                Return the bicycle to a
+                                designated return area.
+                                Keep entrances, walkways
+                                and accessible routes clear.
+                            </li>
+
+                            <li data-i18n="rulesLock">
+                                Park securely and lock the
+                                bicycle as instructed.
+                                Follow the return steps
+                                and check that your rental
+                                shows as ended before leaving.
+                            </li>
+
+                            <li data-i18n="rulesReturnIssue">
+                                If the lock or return
+                                confirmation fails, record
+                                the bicycle ID, location
+                                and time, then seek support.
+                                Do not assume the rental
+                                has ended.
+                            </li>
+
+                        </ol>
+
+                    </div>
+
+                </details>
+
+
+                <!-- =====================================
+                     4. PENALTIES & RESPONSIBILITY
+                ===================================== -->
+
+                <details class="help-topic">
+
+                    <summary>
+
+                        <i data-lucide="circle-alert"
+                           aria-hidden="true"></i>
+
+                        <span class="topic-label">
+
+                            <span class="topic-title"
+                                  data-i18n="helpPenalties">
+                                Penalties &amp; Responsibility
+                            </span>
+
+                            <small data-i18n="helpPenaltiesSub">
+                                Abandoned bikes, fees and appeals
+                            </small>
+
+                        </span>
+
+                        <i data-lucide="chevron-right"
+                           class="topic-chevron"
+                           aria-hidden="true"></i>
+
+                    </summary>
+
+                    <div class="topic-content">
+
+                        <p class="notice"
+                           data-i18n="rulesDraft">
+
+                            Draft policy — not an official
+                            penalty schedule. Fine amounts
+                            and enforcement rules have
+                            not been set.
+
+                        </p>
+
+                        <ol>
+
+                            <li data-i18n="helpAbandoned">
+                                Do not leave a bicycle
+                                outside a designated return
+                                area or hand it to another
+                                rider during your rental.
+
+                                If it cannot be returned
+                                safely, record its location
+                                and seek support.
+                            </li>
+
+                            <li data-i18n="rulesConsequences">
+                                Proposed responses to unsafe
+                                riding, improper returns,
+                                misuse or damage include a
+                                warning, a review of rental
+                                access, or charges under a
+                                future approved policy.
+                            </li>
+
+                            <li data-i18n="rulesAppeal">
+                                If a penalty is issued,
+                                request the reason and
+                                supporting details.
+
+                                Keep your rental record
+                                and evidence, and ask for
+                                a review through the
+                                official support channel
+                                when available.
+                            </li>
+
+                        </ol>
+
+                    </div>
+
+                </details>
+
+
+                <!-- =====================================
+                     5. FREQUENTLY ASKED QUESTIONS
+                ===================================== -->
+
+                <details class="help-topic">
+
+                    <summary>
+
+                        <i data-lucide="circle-help"
+                           aria-hidden="true"></i>
+
+                        <span class="topic-label">
+
+                            <span class="topic-title"
+                                  data-i18n="helpFaq">
+                                Frequently Asked Questions
+                            </span>
+
+                            <small data-i18n="helpFaqSub">
+                                Common rental problems and solutions
+                            </small>
+
+                        </span>
+
+                        <i data-lucide="chevron-right"
+                           class="topic-chevron"
+                           aria-hidden="true"></i>
+
+                    </summary>
+
+                    <div class="topic-content">
+
+
+                        <!-- FAQ 1 -->
+
+                        <h2 data-i18n="helpFaqLock">
+                            What if the bicycle will not unlock?
+                        </h2>
+
+                        <p data-i18n="helpFaqLockAnswer">
+                            Check that you selected the
+                            correct bicycle and follow
+                            the on-screen instructions.
+
+                            Do not force the lock.
+                            If the problem continues,
+                            record the bicycle ID and any
+                            error message, then seek support.
+                        </p>
+
+
+                        <!-- FAQ 2 -->
+
+                        <h2 data-i18n="helpFaqEnd">
+                            My rental still looks active
+                            after returning. What should I do?
+                        </h2>
+
+                        <p data-i18n="rulesReturnIssue">
+                            If the lock or return
+                            confirmation fails, record
+                            the bicycle ID, location and
+                            time, then seek support.
+                            Do not assume the rental
+                            has ended.
+                        </p>
+
+
+                        <!-- FAQ 3 -->
+
+                        <h2 data-i18n="helpFaqLater">
+                            Can I report a problem after my rental?
+                        </h2>
+
+                        <p data-i18n="rulesReport">
+                            Report problems during or
+                            after a rental through the
+                            official campus support
+                            channel when available.
+
+                            Do not continue riding a
+                            damaged bicycle.
+                        </p>
+
+
+                        <!-- FAQ 4 -->
+
+                        <h2 data-i18n="helpFaqFee">
+                            How much is the penalty?
+                        </h2>
+
+                        <p data-i18n="rulesDraft">
+                            Draft policy — not an official
+                            penalty schedule. Fine amounts
+                            and enforcement rules have
+                            not been set.
+                        </p>
+
+
+                    </div>
+
+                </details>
+
+
+            </div>
+
         </main>
-        <nav class="bottom-nav" aria-label="Main navigation" data-navigation></nav>
+
+
+        <!-- =====================================
+             BOTTOM NAVIGATION
+        ===================================== -->
+
+        <nav class="bottom-nav"
+             aria-label="Main navigation"
+             data-navigation>
+        </nav>
+
     </div>
+
 </body>
 
 </html>

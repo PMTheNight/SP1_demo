@@ -87,89 +87,26 @@
             </section>
  
             
-            <section class="login-form">
-
-                <div class="form-heading">
-                    <h2 data-i18n="welcomeBack">Welcome Back!</h2>
-                    <p data-i18n="signInDescription">Sign in with your AU student account.</p>
-                </div>
-
-                <p class="notice">Frontend preview. Authentication is not connected. Do not enter a real password.</p><a class="save-button action-link" href="pages/home.html">Explore rider preview</a><a class="back-link" href="pages/admin/overview.html">Admin preview</a><form id="loginForm">
-
-                    
-                    <div class="form-group">
-
-                        <label for="email" data-i18n="studentEmail">
-                            Student Email
-                        </label>
-
-                        <input
-                            type="email"
-                            id="email"
-                           name="email"
-                            placeholder="student@au.edu"
-                            autocomplete="username"
-                            required
-                        >
-
-                    </div>
-
-                    
-                    <div class="form-group">
-
-                        <label for="password" data-i18n="password">
-                            Password
-                        </label>
-
-                        <div class="password-wrapper">
-
-                            <input
-                                type="password"
-                                id="password"
-                                name="password"
-                                placeholder="Enter your password"
-                                data-i18n-placeholder="passwordPlaceholder"
-                                autocomplete="current-password"
-                                required
-                            >
-
-                            <button
-                                type="button"
-                                id="togglePassword"
-                                class="password-toggle"
-                                aria-label="Show password"
-                            >
-                                Show
-                            </button>
-
-                        </div>
-
-                    </div>
-
-                    
-                    <a href="pages/help.html" class="forgot-password" data-i18n="forgotPassword">
-                        Forgot password?
-                    </a>
-
-                    
-                    <button
-                        type="submit"
-                        class="login-button"
-                    >
-                        <span data-i18n="signIn">Sign In</span>
-                    </button>
-
-                <p id="loginMessage" role="status"></p></form>
-
-                
-                <p class="signup-text">
-                    <span data-i18n="newToSmartBike">New to SmartBike?</span>
-                    <a href="pages/help.html" data-i18n="createAccount">Create account</a>
-                </p>
-
+            <section class="login-form" aria-label="Student sign in">
+                <div class="form-heading"><h2>Welcome back</h2><p>Sign in with a code sent to your AU student email. No password needed.</p></div>
+                <p id="localNotice" class="notice" hidden></p>
+                <form id="emailForm">
+                    <div class="form-group"><label for="email">Student email</label><input type="email" id="email" name="email" placeholder="u1234567@au.edu" autocomplete="email" maxlength="29" required aria-describedby="emailHint"></div>
+                    <p id="emailHint" class="login-hint">Use your student address beginning with u and your student number.</p>
+                    <button id="sendCode" class="login-button" type="submit">Send verification code</button>
+                    <button id="existingCode" class="login-text-button" type="button">I already have a code</button>
+                </form>
+                <form id="codeForm" hidden>
+                    <p>Enter the verification code for <strong id="sentTo"></strong>.</p>
+                    <div class="form-group"><label for="code">Six-digit code</label><input id="code" name="code" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" minlength="6" maxlength="6" required></div>
+                    <button id="verifyCode" class="login-button" type="submit">Verify and sign in</button>
+                    <div class="login-links"><button id="resendCode" type="button" class="login-text-button">Resend code</button><button id="changeEmail" type="button" class="login-text-button">Change email</button></div>
+                </form>
+                <p id="loginMessage" class="form-message" role="status" aria-live="polite"></p>
+                <p class="login-hint">First visit? Your student profile is created after you verify your email.</p>
+                <p class="login-hint"><a href="pages/help.html">Need help?</a></p>
             </section>
 
-            
             <footer class="login-footer">
                 <p data-i18n="footerText">AU SmartBike · Bike Renting System</p>
             </footer>

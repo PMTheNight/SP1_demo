@@ -137,3 +137,11 @@ html.dark-mode .login-card .hero-text h2 {
 
 
 @media(max-width:599px){.login-card{padding:24px 20px}.login-card .hero{gap:12px;padding:20px 14px}.hero-text h1,.hero-text h2{font-size:clamp(20px,7vw,32px)}}
+
+.login-links { display:flex; justify-content:space-between; gap:12px; margin:18px 0; flex-wrap:wrap; }
+.login-text-button { color:var(--primary); background:none; border:0; padding:8px 0; cursor:pointer; font:inherit; font-size:13px; }
+.login-text-button:disabled { color:var(--muted); cursor:wait; }
+.login-hint { color:var(--muted); font-size:13px; line-height:1.5; }
+#code { font-size:24px; letter-spacing:.35em; }
+#sentTo { overflow-wrap:anywhere; }
+.login-page .notice { font-size:13px; }

@@ -1,0 +1,209 @@
+/* =====================================
+   1. PAGE LAYOUT AND BRAND
+===================================== */
+.help-shell {
+    width: min(calc(100% - 32px), 768px);
+    margin: 16px auto;
+    padding: 13px 12px;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    background: var(--surface);
+}
+
+.help-shell .brand {
+    font-size: 16px;
+    gap: 8px;
+}
+
+.help-shell .brand-logo {
+    width: 24px;
+    height: 24px;
+    border-radius: 7px;
+    font-size: 12px;
+}
+
+.help-shell h1 {
+    margin: 16px 0 5px;
+    font-size: 20px;
+    line-height: 1.4;
+}
+
+.help-subtitle {
+    margin: 0 0 14px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* =====================================
+   2. ASSISTANCE CARD
+===================================== */
+.assistance-card {
+    padding: 12px;
+    border-radius: 13px;
+    background: var(--selected);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.assistance-card h2 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 8px;
+    font-size: 16px;
+}
+
+.assistance-card svg, .help-topic summary > svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    color: var(--primary);
+    stroke-width: 1.7;
+}
+
+.assistance-card p {
+    margin: 8px 0;
+}
+
+.assistance-card button {
+    width: 100%;
+    min-height: 38px;
+    padding: 8px 12px;
+    background: #168B61;
+    color: white;
+    border: 0;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.assistance-card button:hover {
+    background: #10734F;
+}
+
+.assistance-card .contact-hint {
+    color: var(--muted);
+    margin-bottom: 0;
+}
+
+#contact-guidance {
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+}
+
+/* =====================================
+   3. EXPANDABLE TOPICS
+===================================== */
+.help-topics {
+    margin-top: 8px;
+}
+
+.help-topic {
+    border-bottom: 1px solid var(--border);
+}
+
+.help-topic summary {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 0 8px;
+    min-height: 69px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.help-topic summary::-webkit-details-marker {
+    display: none;
+}
+
+.topic-label {
+    display: grid;
+    gap: 3px;
+    flex: 1;
+    min-width: 0;
+    line-height: 1.6;
+}
+
+.topic-title {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.topic-label small {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.help-topic summary > .topic-chevron {
+    width: 16px;
+    color: var(--muted);
+    transition: transform .15s;
+}
+
+.help-topic[open] summary > .topic-chevron {
+    transform: rotate(90deg);
+}
+
+.topic-content {
+    padding: 4px 24px 16px 30px;
+    font-size: 14px;
+    line-height: 1.85;
+    overflow-wrap: anywhere;
+}
+
+.topic-content h2 {
+    font-size: 14px;
+    margin: 16px 0 6px;
+}
+
+.topic-content ol {
+    padding-inline-start: 20px;
+    margin: 10px 0;
+}
+
+.topic-content li + li {
+    margin-top: 10px;
+}
+
+.topic-content .notice {
+    padding: 12px;
+}
+
+/* =====================================
+   4. BACK LINK AND HEADING
+===================================== */
+.help-shell .page-heading {
+    margin-top: 16px;
+}
+
+.help-shell .page-heading .back-link {
+    margin-bottom: 8px;
+}
+
+.help-shell .page-heading h1 {
+    margin-top: 0;
+}
+
+/* =====================================
+   5. MOBILE LAYOUT
+===================================== */
+@media(max-width:420px) {
+    .help-shell {
+        width: calc(100% - 20px);
+        margin: 10px auto;
+    }
+    .topic-content {
+        padding-right: 0;
+        padding-left: 12px;
+    }
+}
+
+/* =====================================
+   6. REDUCED MOTION
+===================================== */
+@media(prefers-reduced-motion:reduce) {
+    .help-topic summary > .topic-chevron {
+        transition: none;
+    }
+}
