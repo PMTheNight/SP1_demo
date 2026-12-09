@@ -1,0 +1,242 @@
+.history-page{
+    background-color: #FFFFFF;
+}
+.history-page .page-content{
+    background-color: #FFFFFF;
+    padding-bottom: 110px;
+}
+.history-page .page-heading {
+    margin-bottom: 26px;
+}
+.history-page .page-heading h1{
+    margin: 8px 0 10px;
+}
+.history-page .page-description{
+    color: #7A8B86;
+    font-size: 14px;
+    margin: 0;
+}
+/* Ride Summary */
+.history-page .ride-summary {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+
+    padding: 26px 22px;
+    margin-bottom: 30px;
+
+    background-color: #10283F;
+    border-radius: 18px;
+}
+
+.history-page .summary-item {
+    text-align: center;
+}
+
+.history-page .summary-item p {
+    margin: 0 0 12px;
+    color: #C5D0DA;
+    font-size: 13px;
+}
+
+.history-page .summary-item h2 {
+    margin: 0;
+    color: #FFFFFF;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+/* Recent Rides Heading */
+
+.history-page .section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    margin-bottom: 18px;
+}
+
+.history-page .section-heading h2 {
+    margin: 0;
+    color: #10283F;
+    font-size: 21px;
+}
+
+.history-page .section-heading span {
+    color: #7A8B86;
+    font-size: 13px;
+}
+
+/* Ride Cards */
+
+.history-page .ride-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.history-page .ride-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E5EAE7;
+    border-radius: 18px;
+    padding: 18px 20px;
+}
+
+/* Date and Status */
+
+.history-page .ride-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    margin-bottom: 16px;
+}
+
+.history-page .ride-date {
+    color: #7A8B86;
+    font-size: 13px;
+}
+
+.history-page .ride-status {
+    background-color: #E2F3EA;
+    color: #168B61;
+
+    padding: 7px 12px;
+    border-radius: 10px;
+
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* Ride Route */
+
+.history-page .ride-route {
+    margin-bottom: 18px;
+}
+
+.history-page .route-stop {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    position: relative;
+    min-height: 36px;
+}
+
+.history-page .route-stop strong {
+    color: #10283F;
+    font-size: 15px;
+}
+
+.history-page .route-dot {
+    width: 11px;
+    height: 11px;
+    flex-shrink: 0;
+
+    border-radius: 50%;
+    background-color: #168B61;
+}
+
+/* Route Connection Line */
+
+.history-page .route-stop.start::after {
+    content: "";
+
+    position: absolute;
+    left: 5px;
+    top: calc(50% + 6px);
+
+    width: 2px;
+    height: calc(100% - 6px);
+
+    background-color: #CFE6DD;
+}
+
+.history-page .route-stop.end .route-dot {
+    background-color: #10283F;
+}
+
+/* Duration, Distance and Fare */
+
+.history-page .ride-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.history-page .ride-details {
+    color: #7A8B86;
+    font-size: 13px;
+}
+
+.history-page .ride-fare {
+    color: #10283F;
+    font-size: 18px;
+}
+
+/* History Information */
+
+.history-page .history-info {
+    margin-top: 50px;
+    padding-bottom: 20px;
+}
+
+.history-page .history-info p {
+    margin: 0 0 8px;
+    color: #7A8B86;
+    font-size: 12px;
+}
+
+/* =====================================
+   RIDE HISTORY DARK MODE
+===================================== */
+
+html.dark-mode .history-page,
+html.dark-mode .history-page .page-content {
+    background-color: #101820;
+}
+
+html.dark-mode .history-page .ride-card {
+    background-color: #1C2933;
+    border-color: #3A4A55;
+}
+
+html.dark-mode .history-page .section-heading h2,
+html.dark-mode .history-page .route-stop strong,
+html.dark-mode .history-page .ride-fare {
+    color: #F1F5F9;
+}
+
+html.dark-mode .history-page .route-stop.end .route-dot {
+    background-color: #F1F5F9;
+}
+
+/* =====================================
+   RIDE HISTORY RESPONSIVENESS
+===================================== */
+
+@media (max-width: 599px) {
+
+    .history-page .ride-summary {
+        padding: 22px 14px;
+    }
+
+    .history-page .ride-card {
+        padding: 16px;
+    }
+
+    .history-page .summary-item h2 {
+        font-size: 28px;
+    }
+
+    .history-page .route-stop strong {
+        font-size: 14px;
+    }
+
+    .history-page .section-heading h2 {
+        font-size: 19px;
+    }
+}

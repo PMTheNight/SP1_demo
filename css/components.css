@@ -1,0 +1,206 @@
+/* =====================================
+   2. HEADER / AU LOGO
+===================================== */
+.app-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 70px;
+    padding: 0 22px;
+    background-color: var(--surface);
+}
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    font-weight: 700;
+    color: var(--text);
+    text-decoration: none;
+}
+/* green box of AU logo */
+.brand-logo, .brand-icon {
+    width: 28px;
+    height: 28px;
+    display: grid;
+    place-items: center;
+    background-color: #168B61;
+    color: #FFFFFF;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+}
+.icon-button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-size: 22px;
+    cursor: pointer;
+}
+
+
+/* =====================================
+   3. PAGE LAYOUT + PAGE HEADING
+===================================== */
+/* On a 390px phone, the content width is 354px.
+   On a 1440px desktop, the content width stops at 720px.
+   The page remains responsive without separate widths for every device. */
+.page-content {
+    width: min(calc(100% - 36px), 720px);
+    margin: 20px auto 0;
+    padding: 28px 20px 110px;
+    background-color: var(--surface);
+    border-radius: 10px;
+}
+.page-heading h1 {
+    margin: 0 0 20px;
+    color: var(--text);
+    font-size: clamp(24px, 4vw, 32px);
+}
+.page-heading .eyebrow, .section-label {
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .8px;
+}
+.page-heading .eyebrow { margin: 0 0 7px; }
+.section-label { margin: 0 0 14px; }
+.page-description { margin: 0 0 24px; color: var(--muted); font-size: 13px; }
+.back-link {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: var(--primary);
+    font-size: 13px;
+    text-decoration: none;
+}
+.back-link:hover { text-decoration: underline; }
+
+
+/* =====================================
+   4. STUDENT PROFILE CARD
+===================================== */
+.profile-card {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+    padding: 24px;
+    margin-bottom: 26px;
+    background-color: var(--surface);
+    border-radius: 16px;
+}
+/* The Settings card was deliberately borderless in the original CSS.
+   Original note: background-color: white; was commented out. */
+.settings-page .profile-card {
+    /* background-color: white; */
+    padding: 10px 8px;
+    margin-bottom: 12px;
+}
+.avatar {
+    width: 72px;
+    height: 72px;
+    /* flex-shrink: 0 tells the browser to preserve its 72px width.
+       This matters on small mobile screens. */
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background-color: var(--primary-soft);
+    color: var(--primary);
+    font-size: 26px;
+    font-weight: 700;
+}
+.profile-details { min-width: 0; }
+.profile-details h2 {
+    margin: 0 0 6px;
+    color: var(--text);
+    font-size: 17px;
+}
+.profile-details p {
+    margin: 0 0 10px;
+    color: var(--muted);
+    font-size: 12px;
+}
+.status-pill {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 30px;
+    background: var(--primary-soft);
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+
+/* =====================================
+   7. SAVE AND CANCEL BUTTONS
+===================================== */
+.form-actions { display: flex; gap: 12px; }
+.save-button {
+    padding: 13px 18px;
+    border: none;
+    border-radius: 10px;
+    background: #168B61;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color .2s;
+}
+.save-button:hover { background-color: #10734F; }
+.cancel-button {
+    flex: 1;
+    padding: 14px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background-color: var(--surface);
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+}
+.cancel-button:hover { background-color: var(--selected); }
+
+
+/* =====================================
+   10. SHARED BOTTOM NAVIGATION
+   Same centered location on Profile and Settings.
+===================================== */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    right: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: min(calc(100% - 36px), 720px);
+    transform: translateX(-50%);
+    padding: 12px 8px max(12px, env(safe-area-inset-bottom));
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px 16px 0 0;
+    z-index: 100;
+}
+.bottom-nav a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    min-width: 60px;
+    color: var(--subtle-text);
+    text-decoration: none;
+    font-size: 13px;
+}
+.bottom-nav svg { width: 22px; height: 22px; stroke-width: 2; }
+.bottom-nav a.active { color: var(--primary); font-weight: 700; }
+
+
+.text-muted { color: var(--muted); }
+.notice { padding: 16px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface-subtle); line-height: 1.6; }
+.action-link { display: inline-block; text-decoration: none; margin: 8px 8px 8px 0; }
+:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
+[hidden] { display: none !important; }
+button:disabled { opacity: .55; cursor: not-allowed; }
+@media(max-width:599px){.app-header{min-height:60px;padding:0 16px}.page-content{padding:24px 14px 110px}.profile-card{padding:16px;gap:14px}.avatar{width:52px;height:52px;font-size:20px}.menu-item{padding:14px;gap:12px}.form-actions{flex-direction:column}}
+@media(max-width:380px){.theme-option{flex-direction:column}.bottom-nav a{min-width:48px}}

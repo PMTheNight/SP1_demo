@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AU SmartBike | Student Login</title>
+
+    
+    
+    
+
+    
+    
+    
+<link rel="stylesheet" href="./css/tokens.css">
+<link rel="stylesheet" href="./css/base.css">
+<link rel="stylesheet" href="./css/components.css">
+<link rel="stylesheet" href="./css/pages/login.css">
+<script type="module" src="./js/pages/login.js"></script>
+</head>
+
+<body class="login-page" data-page="login">
+
+    <main class="login-container">
+
+        <section class="login-card">
+
+            
+            <header class="brand">
+                <div class="brand-icon">AU</div>
+                <span>SmartBike</span>
+            </header>
+
+            
+            <section class="hero">
+
+                <div class="bike-illustration" aria-hidden="true">
+
+                    <svg viewBox="0 0 180 145" fill="none">
+
+                        <circle
+                            cx="45"
+                            cy="103"
+                            r="29"
+                            stroke="currentColor"
+                            stroke-width="3"
+                        />
+
+                        <circle
+                            cx="135"
+                            cy="103"
+                            r="29"
+                            stroke="currentColor"
+                            stroke-width="3"
+                        />
+
+                        <path
+                            d="M45 103 L76 52 L105 103 L45 103
+                               L64 103 L88 72 L135 103 L105 103
+                               M76 52 L96 52 M135 103 L149 46"
+                            stroke="currentColor"
+                            stroke-width="3"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        />
+
+                        <path
+                            d="M143 46 H158 M63 52 H76"
+                            stroke="currentColor"
+                            stroke-width="3"
+                            stroke-linecap="round"
+                        />
+
+                    </svg>
+
+                </div>
+
+                <div class="hero-text">
+                    <h1><span data-i18n="taglineA">A</span></h1> 
+                       <h2><span data-i18n="taglineGreener">Greener</span></h2> 
+                     <h1>  <span data-i18n="taglineEnd">Ride.</span></h1>
+                    
+                </div>
+
+            </section>
+ 
+            
+            <section class="login-form">
+
+                <div class="form-heading">
+                    <h2 data-i18n="welcomeBack">Welcome Back!</h2>
+                    <p data-i18n="signInDescription">Sign in with your AU student account.</p>
+                </div>
+
+                <p class="notice">Frontend preview. Authentication is not connected. Do not enter a real password.</p><a class="save-button action-link" href="pages/home.html">Explore rider preview</a><a class="back-link" href="pages/admin/dashboard.html">Admin preview</a><form id="loginForm">
+
+                    
+                    <div class="form-group">
+
+                        <label for="email" data-i18n="studentEmail">
+                            Student Email
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                           name="email"
+                            placeholder="student@au.edu"
+                            autocomplete="username"
+                            required
+                        >
+
+                    </div>
+
+                    
+                    <div class="form-group">
+
+                        <label for="password" data-i18n="password">
+                            Password
+                        </label>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Enter your password"
+                                data-i18n-placeholder="passwordPlaceholder"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                id="togglePassword"
+                                class="password-toggle"
+                                aria-label="Show password"
+                            >
+                                Show
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    
+                    <a href="pages/help.html" class="forgot-password" data-i18n="forgotPassword">
+                        Forgot password?
+                    </a>
+
+                    
+                    <button
+                        type="submit"
+                        class="login-button"
+                    >
+                        <span data-i18n="signIn">Sign In</span>
+                    </button>
+
+                <p id="loginMessage" role="status"></p></form>
+
+                
+                <p class="signup-text">
+                    <span data-i18n="newToSmartBike">New to SmartBike?</span>
+                    <a href="pages/help.html" data-i18n="createAccount">Create account</a>
+                </p>
+
+            </section>
+
+            
+            <footer class="login-footer">
+                <p data-i18n="footerText">AU SmartBike · Bike Renting System</p>
+            </footer>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

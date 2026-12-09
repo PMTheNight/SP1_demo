@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | AU SmartBike</title>
+    
+    
+    
+    
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/pages/profile.css">
+<script type="module" src="../js/pages/profile.js"></script>
+</head>
+<body class="profile-page" data-page="profile">
+
+<div class="app-shell">
+
+    <header class="app-header">
+        <div class="brand">
+            <span class="brand-logo">AU</span>
+            <span>SmartBike</span>
+        </div>
+        
+    </header>
+
+    <main class="page-content">
+
+        <div class="page-heading">
+            <p class="eyebrow" data-i18n="myAccount">MY ACCOUNT</p>
+            <h1 data-i18n="myProfile">My profile</h1>
+        </div>
+
+        <section class="profile-card">
+            <div class="avatar">?</div>
+
+            <div class="profile-details">
+                <h2 id="profileDisplayName" data-i18n="studentProfile">Phyo Min Khaing</h2>
+                <p data-i18n="accountInfo">U6715185</p>
+                <span class="status-pill" data-i18n="studentAccount">Student account</span>
+            </div>
+        </section>
+
+        <div class="section-label" data-i18n="myAccount">MY ACCOUNT</div>
+
+        <nav class="menu-list" aria-label="Account navigation">
+
+            <a href="history.html" class="menu-item">
+                <span class="menu-icon">↗</span>
+                <span class="menu-text">
+                    <strong data-i18n="rideHistory">Ride history</strong>
+                    <small data-i18n="viewRides">View your previous rides</small>
+                </span>
+                <span class="chevron">›</span>
+            </a>
+
+            <a href="wallet.html" class="menu-item">
+                <span class="menu-icon">◉</span>
+                <span class="menu-text">
+                    <strong data-i18n="walletPayments">Wallet & payments</strong>
+                    <small data-i18n="walletDescription">Balance, top-ups and transactions</small>
+                </span>
+                <span class="chevron">›</span>
+            </a>
+
+            <a href="help.html" class="menu-item">
+                <span class="menu-icon">?</span>
+                <span class="menu-text">
+                    <strong data-i18n="helpSafety">Help & safety</strong>
+                    <small data-i18n="helpDescription">Support and riding information</small>
+                </span>
+                <span class="chevron">›</span>
+            </a>
+
+            <a href="settings.html" class="menu-item">
+                <span class="menu-icon">⚙</span>
+                <span class="menu-text">
+                    <strong data-i18n="accountSettings">Account settings</strong>
+                    <small data-i18n="settingsDescription">Personal details and preferences</small>
+                </span>
+                <span class="chevron">›</span>
+            </a>
+
+        </nav>
+
+        <button class="secondary-button" id="signOutButton">
+            <span data-i18n="signOut">Sign out</span>
+        </button>
+
+    </main>
+
+    
+<nav class="bottom-nav" aria-label="Main navigation" data-navigation></nav>
+
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,30 @@
+:root {
+    color-scheme: light;
+    --background: #FFFFFF;
+    --surface: #FFFFFF;
+    --surface-subtle: #FAFCFB;
+    --text: #10283F;
+    --muted: #64748B;
+    --subtle-text: #8B9893;
+    --border: #E5EAE7;
+    --primary: #168B61;
+    --primary-hover: #10734F;
+    --primary-soft: #DDF5EA;
+    --selected: #EAF8F0;
+}
+
+/* Shared dark theme — switched by app.js on the html element. */
+html.dark-mode {
+    color-scheme: dark;
+    --background: #101820;
+    --surface: #1C2933;
+    --surface-subtle: #24343F;
+    --text: #F1F5F9;
+    --muted: #A8B6C3;
+    --subtle-text: #A8B6C3;
+    --border: #3A4A55;
+    --primary: #49C796;
+    --primary-hover: #75DEB1;
+    --primary-soft: #173E31;
+    --selected: #173E31;
+}

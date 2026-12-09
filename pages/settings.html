@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Account Settings | AU SmartBike</title>
+
+    
+    
+    
+    
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/pages/settings.css">
+<script type="module" src="../js/pages/settings.js"></script>
+</head>
+
+<body class="settings-page" data-page="settings">
+
+<div class="app-shell">
+
+    
+    <header class="app-header">
+        <a href="profile.html" class="brand">
+            <span class="brand-logo">AU</span>
+            <span>SmartBike</span>
+        </a>
+
+       
+    </header>
+
+    <main class="page-content">
+
+        
+        <div class="page-heading">
+            <a href="profile.html" class="back-link">
+                ← <span data-i18n="back">Back</span>
+            </a>
+
+            <h1 data-i18n="settings">Settings</h1>
+
+           
+        </div>
+
+        
+
+        
+        <form id="profileForm" class="settings-form">
+
+            
+
+            <div class="form-field">
+                <label for="displayName" data-i18n="displayName">Display name</label>
+                <input
+                    type="text"
+                    id="displayName"
+                    name="displayName"
+                    placeholder="Enter your nickname"
+                    data-i18n-placeholder="nicknamePlaceholder"
+                    autocomplete="nickname"
+                    maxlength="60"
+                >
+            </div>
+
+            <button type="submit" class="save-button" data-i18n="saveChanges">
+                Save changes
+            </button>
+            <p id="formMessage" class="form-message" role="status"></p>
+
+            
+
+        </form>
+
+
+<div class="settings-form preferences-panel">
+
+    
+    <section class="settings-section">
+        <h2 class="settings-title">
+            <span aria-hidden="true">◇</span>
+            <span data-i18n="displaySettings">Display Settings</span>
+        </h2>
+
+        <p class="settings-description"
+           data-i18n="appearanceDescription">
+            Choose your preferred appearance.
+        </p>
+
+        <div class="theme-options">
+            <label class="theme-option">
+                <input type="radio" name="theme" value="light">
+                <span aria-hidden="true">◇</span>
+                <span data-i18n="lightMode">Light Mode</span>
+            </label>
+
+            <label class="theme-option">
+                <input type="radio" name="theme" value="dark">
+                <span aria-hidden="true">◇</span>
+                <span data-i18n="darkMode">Dark Mode</span>
+            </label>
+        </div>
+    </section>
+
+    
+    <section class="settings-section">
+        <h2 class="settings-title">
+            <span aria-hidden="true">◇</span>
+            <span data-i18n="language">Language</span>
+        </h2>
+
+        <p class="settings-description"
+           data-i18n="languageDescription">
+            Choose your preferred language.
+        </p>
+
+        <div class="language-options">
+
+            <label class="language-option">
+                <input type="radio" name="language" value="en">
+                <span class="flag">🇬🇧</span>
+                <span>English</span>
+            </label>
+
+            <label class="language-option">
+                <input type="radio" name="language" value="th">
+                <span class="flag">🇹🇭</span>
+                <span>ไทย (Thai)</span>
+            </label>
+
+            <label class="language-option">
+                <input type="radio" name="language" value="my">
+                <span class="flag">🇲🇲</span>
+                <span>မြန်မာ (Myanmar)</span>
+            </label>
+
+        </div>
+    </section>
+
+</div>
+
+
+    </main>
+
+    
+    <nav class="bottom-nav" aria-label="Main navigation" data-navigation></nav>
+
+</div>
+
+</body>
+</html>
