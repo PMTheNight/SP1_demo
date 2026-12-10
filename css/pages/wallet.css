@@ -1,0 +1,388 @@
+
+/* =====================================
+   AU SMARTBIKE - WALLET PAGE
+
+   Uses:
+   - tokens.css
+   - base.css
+   - components.css
+
+   Page: pages/wallet.html
+===================================== */
+
+
+/* =====================================
+   1. WALLET PAGE LAYOUT
+===================================== */
+
+.wallet-page {
+    background-color: var(--background);
+    color: var(--text);
+}
+
+/* Keep the same shared page structure */
+.wallet-page .page-content {
+    max-width: 520px;
+    margin: 20px auto 0;
+    padding-bottom: 135px;
+}
+
+/* Page heading */
+.wallet-page .page-heading {
+    margin-bottom: 22px;
+}
+
+/* Small AU / SMARTBIKE text */
+.wallet-page .eyebrow {
+    margin: 8px 0 0;
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+}
+
+
+/* =====================================
+   2. WALLET BALANCE CARD
+===================================== */
+
+.wallet-balance-card {
+    width: 100%;
+    min-height: 160px;
+
+    padding: 20px;
+    border-radius: 18px;
+
+    background-color: #10283F;
+    color: #FFFFFF;
+}
+
+/* My Wallet heading */
+.wallet-balance-card h1 {
+    margin: 0 0 8px;
+
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.2;
+
+    color: #FFFFFF;
+}
+
+/* Available Balance label */
+.wallet-balance-label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    margin: 0;
+
+    color: #E0E8EF;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+/* Wallet icon */
+.wallet-balance-label svg {
+    width: 16px;
+    height: 16px;
+    stroke-width: 2;
+    flex-shrink: 0;
+}
+
+/* Center balance number */
+.wallet-balance {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    gap: 8px;
+
+    margin-top: 10px;
+
+    color: #FFFFFF;
+}
+
+/* 150 */
+#walletBalance {
+    font-size: clamp(34px, 7vw, 42px);
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+/* pts */
+.wallet-points {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+
+/* =====================================
+   3. TRANSACTION SECTION
+===================================== */
+
+.wallet-transactions {
+    margin-top: 32px;
+}
+
+/* Recent transactions title */
+.wallet-transactions .section-label {
+    margin-bottom: 16px;
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0;
+
+    color: var(--text);
+}
+
+
+/* =====================================
+   4. TRANSACTION LIST
+===================================== */
+
+.transaction-list {
+    margin: 0;
+    padding: 0 14px;
+
+    list-style: none;
+
+    background-color: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+}
+
+/* Individual transaction row */
+.transaction-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 12px;
+    min-height: 54px;
+    padding: 15px 4px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+/* Remove line from last transaction */
+.transaction-item:last-child {
+    border-bottom: none;
+}
+
+/* Transaction description */
+.transaction-name {
+    flex: 1;
+    min-width: 0;
+
+    color: var(--text);
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+/* Transaction amount */
+.transaction-amount {
+    flex-shrink: 0;
+
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Points added */
+.transaction-amount.positive {
+    color: var(--primary);
+}
+
+/* Points deducted */
+.transaction-amount.negative {
+    color: var(--text);
+}
+
+
+/* =====================================
+   5. WALLET ACTIONS
+===================================== */
+
+.wallet-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 12px;
+    margin-top: 28px;
+}
+
+/* PromptPay top-up button */
+.wallet-topup-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+
+    width: 100%;
+    min-height: 48px;
+
+    padding: 13px 18px;
+
+    background-color: #168B61;
+    color: #FFFFFF;
+
+    border: none;
+    border-radius: 12px;
+
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+
+    transition: background-color 0.2s ease;
+}
+
+/* PromptPay icon */
+.wallet-topup-button svg {
+    width: 19px;
+    height: 19px;
+    flex-shrink: 0;
+}
+
+/* Enabled button hover */
+.wallet-topup-button:not(:disabled):hover {
+    background-color: #10734F;
+    cursor: pointer;
+}
+
+/* Disabled until payment feature is implemented */
+.wallet-topup-button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+/* Payment availability notice */
+.wallet-topup-note {
+    margin: 0;
+
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+/* Back to Profile */
+.wallet-back-link {
+    display: inline-block;
+
+    margin-top: 4px;
+    padding: 6px 10px;
+
+    color: var(--primary);
+
+    font-size: 12px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+}
+
+.wallet-back-link:hover {
+    text-decoration: underline;
+}
+
+
+/* =====================================
+   6. LIGHT AND DARK MODE
+===================================== */
+
+/*
+   Background, text, borders and transaction
+   cards use shared CSS variables.
+
+   They automatically change when
+   html.dark-mode is active.
+
+   The navy wallet card stays dark in both
+   modes for consistent branding.
+*/
+
+html.dark-mode .wallet-balance-card {
+    background-color: #10283F;
+    color: #FFFFFF;
+}
+
+html.dark-mode .wallet-balance-card h1,
+html.dark-mode .wallet-balance,
+html.dark-mode .wallet-points {
+    color: #FFFFFF;
+}
+
+
+/* =====================================
+   7. TABLET AND DESKTOP
+===================================== */
+
+@media (min-width: 600px) {
+
+    .wallet-page .page-content {
+        padding-left: 28px;
+        padding-right: 28px;
+    }
+
+    .wallet-balance-card {
+        padding: 25px;
+        min-height: 175px;
+    }
+
+    .wallet-balance-card h1 {
+        font-size: 28px;
+    }
+
+    .wallet-transactions {
+        margin-top: 36px;
+    }
+
+    .transaction-item {
+        min-height: 60px;
+    }
+}
+
+
+/* =====================================
+   8. SMALL MOBILE SCREENS
+===================================== */
+
+@media (max-width: 380px) {
+
+    .wallet-page .page-content {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .wallet-balance-card {
+        padding: 18px 15px;
+        min-height: 148px;
+    }
+
+    .wallet-balance-card h1 {
+        font-size: 23px;
+    }
+
+    #walletBalance {
+        font-size: 34px;
+    }
+
+    .wallet-points {
+        font-size: 26px;
+    }
+
+    .transaction-name,
+    .transaction-amount {
+        font-size: 11px;
+    }
+
+    .transaction-list {
+        padding: 0 10px;
+    }
+
+    .transaction-item {
+        gap: 8px;
+    }
+}

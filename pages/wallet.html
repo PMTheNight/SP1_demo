@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+         content="width=device-width, initial-scale=1.0">
+    <title>My Wallet | AU SmartBike</title>
+
+
+
+    <!-- Lucide Icons Library -->
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" 
+    defer>
+    </script>
+
+    <!-- Shared css -->
+    <link rel="stylesheet" href="../css/tokens.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/components.css">
+
+    <!-- Wallet Page CSS -->
+    <link rel="stylesheet" href="../css/pages/wallet.css">
+
+    <!-- Shared JavaScript -->
+    <script type="module" 
+        src="../js/pages/common.js"></script>
+
+
+</head>
+
+<body class="wallet-page" data-page="wallet">
+    <div class="app-shell">
+
+        <!-- App Header -->
+        <header class="app-header">
+            
+
+            <div class="brand">
+                <span class="brand-logo">AU</span>
+                <span>SmartBike</span>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="page-content">
+
+
+            <div class="page-heading">
+                <a href="profile.html" class="back-link">
+                    ← <span data-i18n="back">Back</span>
+                </a>
+
+               
+            </div>
+
+
+            <!-- Wallet Balance -->
+             <section class="wallet-balance-card" 
+                     aria-labelledby="Wallet-title">
+
+                <h1 id="Wallet-title" >
+                   My Wallet
+                </h1>
+
+                <p class="wallet-balance-label">
+
+                    <i data-lucide="wallet"
+                    aria-hidden="true"></i>
+                    <span>Available Balance</span>
+                </p>
+                <div class="wallet-balance">
+
+                    <strong id="walletBalance">
+                        150
+                    </strong>
+
+                    <span class="wallet-points">
+                        pts
+                    </span>
+
+                </div>
+                </section>
+                <!-- =====================================
+                 RECENT TRANSACTIONS
+            ===================================== -->
+
+            <section class="wallet-transactions"
+                     aria-labelledby="transactions-title">
+
+                <h2 id="transactions-title"
+                    class="section-label">
+                    Recent transactions
+                </h2>
+
+
+                <!-- Transaction List -->
+
+                <ul class="transaction-list">
+
+
+                    <!-- Transaction 1 -->
+
+                    <li class="transaction-item">
+
+                        <span class="transaction-name">
+                            Points top-up
+                        </span>
+
+                        <strong class="transaction-amount positive">
+                            +100 pts
+                        </strong>
+
+                    </li>
+
+
+                    <!-- Transaction 2 -->
+
+                    <li class="transaction-item">
+
+                        <span class="transaction-name">
+                            Campus bicycle rental
+                        </span>
+
+                        <strong class="transaction-amount negative">
+                            −20 pts
+                        </strong>
+
+                    </li>
+
+
+                    <!-- Transaction 3 -->
+
+                    <li class="transaction-item">
+
+                        <span class="transaction-name">
+                            Campus bicycle rental
+                        </span>
+
+                        <strong class="transaction-amount negative">
+                            −20 pts
+                        </strong>
+
+                    </li>
+
+
+                    <!-- Transaction 4 -->
+
+                    <li class="transaction-item">
+
+                        <span class="transaction-name">
+                            Points top-up
+                        </span>
+
+                        <strong class="transaction-amount positive">
+                            +100 pts
+                        </strong>
+
+                    </li>
+
+
+                    <!-- Transaction 5 -->
+
+                    <li class="transaction-item">
+
+                        <span class="transaction-name">
+                            Outside campus bicycle rental
+                        </span>
+
+                        <strong class="transaction-amount negative">
+                            −50 pts
+                        </strong>
+
+                    </li>
+
+
+                    <!-- Transaction 6 -->
+
+                    <li class="transaction-item">
+
+                        <span class="transaction-name">
+                            Points top-up
+                        </span>
+
+                        <strong class="transaction-amount positive">
+                            +50 pts
+                        </strong>
+
+                    </li>
+
+
+                </ul>
+
+            </section>
+
+
+            <!-- =====================================
+                 WALLET ACTIONS
+            ===================================== -->
+
+            <section class="wallet-actions"
+                     aria-label="Wallet actions">
+
+                <!-- PromptPay Top-up -->
+
+                <button
+                    type="button"
+                    id="topUpButton"
+                    class="save-button wallet-topup-button"
+                    disabled>
+
+                    <i data-lucide="plus-circle"
+                       aria-hidden="true"></i>
+
+                    <span>Top up with PromptPay</span>
+
+                </button>
+
+                <p class="wallet-topup-note">
+                    PromptPay top-up is not available yet.
+                </p>
+
+
+               
+
+            </section>
+
+
+        </main>
+               
+            
+
+        <nav class="bottom-nav" aria-label="Main navigation" data-navigation></nav>
+
+    </div>
+</body>
+
+</html>
