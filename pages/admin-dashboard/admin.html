@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="AU SmartBike campus operations dashboard for managing bikes, rentals, stations, and transfers."
+    />
+    <meta name="theme-color" content="#102f49" />
+    <title>AU SmartBike — Operations Overview</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Manrope:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./styles.css?v=20261210.5" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to page content</a>
+
+    <div class="app-shell">
+      <aside class="sidebar" id="site-navigation" aria-label="Admin navigation">
+        <div class="sidebar__top">
+          <a class="brand" href="#overview" aria-label="AU SmartBike overview">
+            <span class="brand__badge" aria-hidden="true">AU</span>
+            <span class="brand__wordmark" aria-hidden="true">SmartBike</span>
+          </a>
+
+          <p class="sidebar__tagline">Campus operations</p>
+
+          <nav class="menu" aria-label="Primary">
+            <p class="menu__label" data-label-for="overview">Admin</p>
+            <a class="menu__item is-active" href="#overview" data-route="overview" aria-current="page">
+              <span class="menu__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1.4" stroke="currentColor" stroke-width="1.8"/><rect x="14" y="3.5" width="6.5" height="6.5" rx="1.4" stroke="currentColor" stroke-width="1.8"/><rect x="3.5" y="14" width="6.5" height="6.5" rx="1.4" stroke="currentColor" stroke-width="1.8"/><rect x="14" y="14" width="6.5" height="6.5" rx="1.4" stroke="currentColor" stroke-width="1.8"/></svg>
+              </span>
+              Overview
+            </a>
+            <a class="menu__item" href="#bike-fleet" data-route="bike-fleet">
+              <span class="menu__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="6.5" cy="17.2" r="3.2" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="17.2" r="3.2" stroke="currentColor" stroke-width="1.8"/><path d="m6.5 17.2 4.2-8h3.1l3.7 8m-7.1 0h7.1m-4-8 2.2 8M11.5 9.2H8.7" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/></svg></span>
+              Bike fleet
+            </a>
+            <a class="menu__item" href="#stations" data-route="stations">
+              <span class="menu__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 20.3V4.5h14v15.8M3.5 20.3h17M9 8h1.7m2.6 0H15M9 11.7h1.7m2.6 0H15M9 15.4h1.7m2.6 0H15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/></svg></span>
+              Stations
+            </a>
+            <a class="menu__item" href="#rentals" data-route="rentals">
+              <span class="menu__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="5" width="16" height="15" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M8 3.7v3M16 3.7v3M8 10.2h8M8 14h4.8" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"/></svg></span>
+              Rentals
+            </a>
+            <a class="menu__item" href="#transfers" data-route="transfers">
+              <span class="menu__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 7.5h11.2m0 0-3.4-3.4m3.4 3.4-3.4 3.4M19 16.5H7.8m0 0 3.4-3.4m-3.4 3.4 3.4 3.4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/></svg></span>
+              Transfers
+            </a>
+            <a class="menu__item" href="#reports" data-route="reports">
+              <span class="menu__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 19.5V11m7 8.5V5m7 14.5v-7.2" stroke="currentColor" stroke-linecap="round" stroke-width="2.1"/><path d="M3.8 20.3h16.4" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"/></svg></span>
+              Reports
+            </a>
+            <p class="menu__label" data-label-for="staff-transfers">Staff workspace</p>
+            <a class="menu__item" href="#staff-transfers" data-route="staff-transfers">
+              <span class="menu__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="6" y="4" width="12" height="17" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M9 4h6v3H9zM9 12h6M9 16h4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/></svg></span>
+              My transfers
+            </a>
+          </nav>
+        </div>
+
+        <div class="sidebar__footer">
+          <span class="online-dot" aria-hidden="true"></span>
+          <span class="sidebar__demo-label">Frontend demo</span>
+          <span class="sidebar__workspace-label">Admin workspace</span>
+          <button class="sidebar__account" type="button" data-action="account" aria-label="View account and demo identity">Admin workspace</button>
+        </div>
+      </aside>
+
+      <div class="mobile-bar">
+        <a class="brand brand--mobile" href="#overview" aria-label="AU SmartBike overview">
+          <span class="brand__badge" aria-hidden="true">AU</span>
+          <span class="brand__wordmark" aria-hidden="true">SmartBike</span>
+        </a>
+        <button class="menu-toggle icon-button" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+      <main class="main-content" id="main-content" tabindex="-1">
+        <div class="demo-banner"><div><strong>Frontend demo</strong><span id="demo-status">Sample records · Changes stay in this browser</span></div><button class="text-button" type="button" data-action="demo-settings">Demo settings</button></div>
+        <div id="screen-root" aria-live="off"></div>
+        <footer class="page-footer"><span>AU SmartBike campus operations</span><span>AU CL Building · AU Mall</span></footer>
+      </main>
+    </div>
+
+    <div class="modal-backdrop" id="modal-backdrop" hidden>
+      <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-description">
+        <button class="modal__close icon-button" type="button" aria-label="Close dialog" data-action="close-modal">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6.5 6.5 11 11m0-11-11 11" stroke="currentColor" stroke-linecap="round" stroke-width="2"/></svg>
+        </button>
+        <div class="modal__icon" id="modal-icon" aria-hidden="true"></div>
+        <p class="modal__eyebrow" id="modal-eyebrow">AU SmartBike</p>
+        <h2 id="modal-title">Transfer planner</h2>
+        <p id="modal-description">View an AU SmartBike administration detail.</p>
+        <div id="modal-content"></div>
+      </section>
+    </div>
+    <div class="toast-region" aria-live="polite" aria-atomic="true"></div>
+    <noscript><p class="noscript-note">Enable JavaScript to use the AU SmartBike frontend. No login is required for this demonstration.</p></noscript>
+    <script src="./config.js"></script>
+    <script src="./data.js"></script>
+    <script src="./api.js"></script>
+    <script src="./charts.js?v=20261210"></script>
+    <script src="./ui.js"></script>
+    <script src="./app.js?v=20261210"></script>
+    <script src="./views-overview.js"></script>
+    <script src="./views-fleet.js?v=20261210"></script>
+    <script src="./views-rentals.js"></script>
+    <script src="./views-reports.js?v=20261210.3"></script>
+    <script src="./views-staff.js"></script>
+  </body>
+</html>
