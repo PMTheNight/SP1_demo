@@ -11,6 +11,13 @@
     --primary-hover: #10734F;
     --primary-soft: #DDF5EA;
     --selected: #EAF8F0;
+    --dark-navy: #102A40;
+    --radius-sm: 10px;
+    --radius-lg: 20px;
+    --page-width: 480px;
+    --scanner-accent: #39D5A5;
+    --white: var(var(--background))
+    
 }
 
 /* Shared dark theme — switched by app.js on the html element. */
