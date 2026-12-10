@@ -1,0 +1,69 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Scan Bike | AU SmartBike</title>
+    <link rel="stylesheet" href="../css/tokens.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/components.css">
+</head>
+
+<body>
+
+    <header class="app-header">
+        <div class="brand">
+            <span class="brand-logo">AU</span>
+            <span>SmartBike</span>
+        </div>
+    </header>
+
+    <main class="page-content">
+
+        <a href="dashboard.html" class="back-link">
+            ← Back
+        </a>
+
+        <h1>Scan. Unlock. Go.</h1>
+
+        <p class="text-muted">
+            Point your camera at the QR code on the bike
+        </p>
+
+        <section class="scanner-frame">
+
+            <div class="scan-guide" aria-hidden="true">
+                <span class="corner top-left"></span>
+                <span class="corner top-right"></span>
+                <span class="corner bottom-left"></span>
+                <span class="corner bottom-right"></span>
+            </div>
+
+        </section>
+
+        <p class="txtcannotscan">
+            Can't scan the code?
+        </p>
+
+        <p class="txtenterbikeID">
+            Enter the bike number printed below the QR.
+        </p>
+
+        <input type="text"
+               class="form-input"
+               aria-label="Bike ID"
+               placeholder="Bike ID · e.g. AU-024">
+
+        <button class="btn-primary">
+            Find bike
+        </button>
+
+    </main>
+
+</body>
+</html>
